@@ -265,7 +265,6 @@ section[id] { scroll-margin-top: 1.5rem; }
   color: #f8faf3;
 }
 .contact h2 { margin: .63rem 0 .56rem; }
-.contact p:not(.eyebrow) { color: #c8d3c7; max-width: 31rem; }
 .contact .button { flex-shrink: 0; }
 .site-footer { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 6rem; color: var(--muted); font-size: .92rem; }
 .site-footer .mark { width: 1.65rem; height: 1.65rem; border-radius: .4rem; font-size: .85rem; }
